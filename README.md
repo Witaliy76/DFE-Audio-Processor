@@ -2,7 +2,7 @@
 
 **Версия 0.0.1 · 11 декабря 2026 · Witaliy76**
 
-DFE Audio Processor — отладочный DSP-плагин для Winamp и AIMP на Windows. Он запускает цепочку обработки [DSP for ESP](https://github.com/Witaliy76/DSP_for_ESP) прямо в плеере. Можно слушать знакомые записи, менять параметры на ходу, сравнивать вход с выходом и настраивать пресеты ядра.
+DFE Audio Processor — отладочный DSP-плагин для Winamp и AIMP на Windows. Он запускает цепочку обработки DSP for ESP прямо в плеере. Можно слушать знакомые записи, менять параметры на ходу, сравнивать вход с выходом и настраивать пресеты ядра.
 
 [Скачать dfe_winamp_dsp.dll для Windows x86](https://github.com/Witaliy76/DFE-Audio-Processor/releases/download/v0.0.1/dfe_winamp_dsp.dll)
 
